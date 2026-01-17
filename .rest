@@ -1,0 +1,114 @@
+### POST
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+    "name": "Hadriansyah Wijaya",
+    "email": "hadri@gmail.com",
+    "password": "hadri123"
+}
+
+### LOGIN
+POST http://localhost:3000/api/users/login
+Content-Type: application/json
+
+{
+    "email": "rsiagian@gmail.com",
+    "password": "ricardo123"
+}
+
+### GET USER
+GET http://localhost:3000/api/users/current
+Authorization: 8b259a61-680a-40b2-bbb3-3a1f628e28c2
+Content-Type: application/json
+
+
+### UPDATE USER
+PATCH http://localhost:3000/api/users/current
+Authorization: 9ef71ad4-8bcc-4d1f-b43d-2e48bf83012c
+Content-Type: application/json
+
+{
+    "name": "Dwi Kurniawan Updated",
+    "password": "dwi12345"
+}
+
+
+### LOGOUT USER
+DELETE http://localhost:3000/api/users/logout
+Authorization: eb96e857-d2e1-4a95-88d0-2ee4daaa6d5b
+Content-Type: application/json
+
+
+### CREATE CATEGORY
+POST http://localhost:3000/api/category
+Authorization: d03a134f-e5a4-4ed8-934b-9429eb5e86fe
+Content-Type: application/json
+
+{
+    "name" : "Investasi"
+}
+
+### GET SINGLE CATEGORY
+GET http://localhost:3000/api/category/1
+Authorization: 8b259a61-680a-40b2-bbb3-3a1f628e28c2
+Content-Type: application/json
+
+### GET ALL CATEGORY
+GET http://localhost:3000/api/category
+Authorization: 8b259a61-680a-40b2-bbb3-3a1f628e28c2
+Content-Type: application/json
+
+### UPDATE CATEGORY
+PUT http://localhost:3000/api/category/1
+Authorization: 8b259a61-680a-40b2-bbb3-3a1f628e28c2
+Content-Type: application/json
+
+{
+    "name" : "Gaji Updated"
+}
+
+### DELETE CATEGORY
+DELETE  http://localhost:3000/api/category/1
+Authorization: 8b259a61-680a-40b2-bbb3-3a1f628e28c2
+Content-Type: application/json
+
+
+### CREATE TRANSACTION
+POST http://localhost:3000/api/transaction/5
+Authorization: de726266-cfed-4277-a5bc-daf03b6d8c23
+Content-Type: application/json
+
+{
+    "amount": 200000,
+    "type": "EXPENSE",
+    "note": "Shopping"
+}
+
+
+### SEARCH TRANSACTIONS
+GET http://localhost:3000/api/transactions
+Authorization: 811a6fc2-5f62-4271-9c27-1d273135d074
+Content-Type: application/json
+
+### GET FINANCIAL STATUS
+GET http://localhost:3000/api/financial-status
+Authorization: 811a6fc2-5f62-4271-9c27-1d273135d074
+Content-Type: application/json
+
+### GET SPESIFIC TRANSACTION
+GET http://localhost:3000/api/transaction/5/3
+Authorization: 811a6fc2-5f62-4271-9c27-1d273135d074
+Content-Type: application/json
+
+
+### UPDATE SPESIFIC TRANSACTION
+PUT http://localhost:3000/api/transaction/5/3
+Authorization: 811a6fc2-5f62-4271-9c27-1d273135d074
+Content-Type: application/json
+
+{
+    "type" : "EXPENSE",
+    "amount" : 25000,
+    "note" : "Makan Siang"
+}
